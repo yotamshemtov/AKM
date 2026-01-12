@@ -1,0 +1,751 @@
+2025-12-20 11:26:22,561 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-20 11:26:22,561 - feestimator - INFO - preparing data
+2025-12-20 11:26:22,562 - feestimator - INFO - data firms=40 workers=1913 observations=9565
+2025-12-20 11:26:22,562 - feestimator - INFO - data movers=1780 stayers=133
+2025-12-20 11:26:22,566 - feestimator - INFO - preparing linear solver
+2025-12-20 11:26:22,569 - feestimator - INFO - total variance: 2.2724
+2025-12-20 11:26:22,569 - feestimator - INFO - estimating firm and worker effects
+2025-12-20 11:26:22,570 - feestimator - INFO - solver time: 0.0010 seconds
+2025-12-20 11:26:22,571 - feestimator - INFO - expected total time: 0.0037 minutes
+2025-12-20 11:26:22,571 - feestimator - INFO - fixed effect R-square 0.7770
+2025-12-20 11:26:22,571 - feestimator - INFO - [fe] variance of residuals 0.5070
+2025-12-20 11:26:22,571 - feestimator - INFO - starting plug-in estimation
+2025-12-20 11:26:22,571 - feestimator - INFO - [fe]
+2025-12-20 11:26:22,571 - feestimator - INFO - var(psi)_fe=0.7868
+2025-12-20 11:26:22,571 - feestimator - INFO - cov(psi, alpha)_fe=0.1877
+2025-12-20 11:26:22,571 - feestimator - INFO - [ho] variance of residuals 0.6370
+2025-12-20 11:26:22,571 - feestimator - INFO - [ho] [approximate trace] ndraws=10
+2025-12-20 11:26:22,586 - feestimator - DEBUG - [ho] [approximate trace] step 1/10 done
+2025-12-20 11:26:22,587 - feestimator - DEBUG - [ho] [approximate trace] step 2/10 done
+2025-12-20 11:26:22,587 - feestimator - DEBUG - [ho] [approximate trace] step 3/10 done
+2025-12-20 11:26:22,587 - feestimator - DEBUG - [ho] [approximate trace] step 4/10 done
+2025-12-20 11:26:22,588 - feestimator - DEBUG - [ho] [approximate trace] step 5/10 done
+2025-12-20 11:26:22,588 - feestimator - DEBUG - [ho] [approximate trace] step 6/10 done
+2025-12-20 11:26:22,588 - feestimator - DEBUG - [ho] [approximate trace] step 7/10 done
+2025-12-20 11:26:22,588 - feestimator - DEBUG - [ho] [approximate trace] step 8/10 done
+2025-12-20 11:26:22,589 - feestimator - DEBUG - [ho] [approximate trace] step 9/10 done
+2025-12-20 11:26:22,589 - feestimator - DEBUG - [ho] [approximate trace] step 10/10 done
+2025-12-20 11:26:22,589 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=200, using 1 core(s)
+2025-12-20 11:26:22,644 - feestimator - INFO - [he] [approximate pii] done with pii batch
+2025-12-20 11:26:22,644 - feestimator - INFO - [he] leverage range 0.1356 to 0.2905
+2025-12-20 11:26:22,646 - feestimator - INFO - [he] variance of residuals 0.6330
+2025-12-20 11:26:22,646 - feestimator - INFO - [he] [approximate trace] ndraws=10
+2025-12-20 11:26:22,647 - feestimator - DEBUG - [he] [approximate trace] step 1/10 done
+2025-12-20 11:26:22,647 - feestimator - DEBUG - [he] [approximate trace] step 2/10 done
+2025-12-20 11:26:22,647 - feestimator - DEBUG - [he] [approximate trace] step 3/10 done
+2025-12-20 11:26:22,648 - feestimator - DEBUG - [he] [approximate trace] step 4/10 done
+2025-12-20 11:26:22,648 - feestimator - DEBUG - [he] [approximate trace] step 5/10 done
+2025-12-20 11:26:22,648 - feestimator - DEBUG - [he] [approximate trace] step 6/10 done
+2025-12-20 11:26:22,649 - feestimator - DEBUG - [he] [approximate trace] step 7/10 done
+2025-12-20 11:26:22,649 - feestimator - DEBUG - [he] [approximate trace] step 8/10 done
+2025-12-20 11:26:22,649 - feestimator - DEBUG - [he] [approximate trace] step 9/10 done
+2025-12-20 11:26:22,650 - feestimator - DEBUG - [he] [approximate trace] step 10/10 done
+2025-12-20 11:26:22,650 - feestimator - INFO - [fe] VARIANCES
+2025-12-20 11:26:22,650 - feestimator - INFO - var(psi)_fe=0.7868
+2025-12-20 11:26:22,650 - feestimator - INFO - [fe] COVARIANCES
+2025-12-20 11:26:22,650 - feestimator - INFO - cov(psi, alpha)_fe=0.1877
+2025-12-20 11:26:22,650 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-20 11:26:22,650 - feestimator - INFO - tr_var(psi)_ho=0.0087 (sd=4.4653e-03)
+2025-12-20 11:26:22,650 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-20 11:26:22,650 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.0049 (sd=4.2759e-03)
+2025-12-20 11:26:22,650 - feestimator - INFO - [ho] VARIANCES
+2025-12-20 11:26:22,650 - feestimator - INFO - var(psi)_ho=0.7813
+2025-12-20 11:26:22,650 - feestimator - INFO - [ho] COVARIANCES
+2025-12-20 11:26:22,650 - feestimator - INFO - cov(psi, alpha)_ho=0.1908
+2025-12-20 11:26:22,650 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-20 11:26:22,650 - feestimator - INFO - tr_var(psi)_he=0.0032 (sd=4.7284e-03)
+2025-12-20 11:26:22,650 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-20 11:26:22,650 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0017 (sd=3.9431e-03)
+2025-12-20 11:26:22,650 - feestimator - INFO - [he] VARIANCES
+2025-12-20 11:26:22,650 - feestimator - INFO - var(psi)_he=0.7836
+2025-12-20 11:26:22,650 - feestimator - INFO - [he] COVARIANCES
+2025-12-20 11:26:22,650 - feestimator - INFO - cov(psi, alpha)_he=0.1894
+2025-12-20 11:26:22,650 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-20 11:26:22,650 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-20 11:26:40,005 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-20 11:26:40,005 - feestimator - INFO - preparing data
+2025-12-20 11:26:40,006 - feestimator - INFO - data firms=40 workers=1913 observations=9565
+2025-12-20 11:26:40,007 - feestimator - INFO - data movers=1780 stayers=133
+2025-12-20 11:26:40,010 - feestimator - INFO - preparing linear solver
+2025-12-20 11:26:40,013 - feestimator - INFO - total variance: 2.2724
+2025-12-20 11:26:40,013 - feestimator - INFO - estimating firm and worker effects
+2025-12-20 11:26:40,014 - feestimator - INFO - solver time: 0.0004 seconds
+2025-12-20 11:26:40,014 - feestimator - INFO - expected total time: 0.0015 minutes
+2025-12-20 11:26:40,014 - feestimator - INFO - fixed effect R-square 0.7770
+2025-12-20 11:26:40,014 - feestimator - INFO - [fe] variance of residuals 0.5070
+2025-12-20 11:26:40,014 - feestimator - INFO - starting plug-in estimation
+2025-12-20 11:26:40,014 - feestimator - INFO - [fe]
+2025-12-20 11:26:40,014 - feestimator - INFO - var(psi)_fe=0.7868
+2025-12-20 11:26:40,015 - feestimator - INFO - cov(psi, alpha)_fe=0.1877
+2025-12-20 11:26:40,015 - feestimator - INFO - [ho] variance of residuals 0.6370
+2025-12-20 11:26:40,015 - feestimator - INFO - [ho] [approximate trace] ndraws=10
+2025-12-20 11:26:40,016 - feestimator - DEBUG - [ho] [approximate trace] step 1/10 done
+2025-12-20 11:26:40,017 - feestimator - DEBUG - [ho] [approximate trace] step 2/10 done
+2025-12-20 11:26:40,018 - feestimator - DEBUG - [ho] [approximate trace] step 3/10 done
+2025-12-20 11:26:40,019 - feestimator - DEBUG - [ho] [approximate trace] step 4/10 done
+2025-12-20 11:26:40,019 - feestimator - DEBUG - [ho] [approximate trace] step 5/10 done
+2025-12-20 11:26:40,020 - feestimator - DEBUG - [ho] [approximate trace] step 6/10 done
+2025-12-20 11:26:40,021 - feestimator - DEBUG - [ho] [approximate trace] step 7/10 done
+2025-12-20 11:26:40,021 - feestimator - DEBUG - [ho] [approximate trace] step 8/10 done
+2025-12-20 11:26:40,022 - feestimator - DEBUG - [ho] [approximate trace] step 9/10 done
+2025-12-20 11:26:40,022 - feestimator - DEBUG - [ho] [approximate trace] step 10/10 done
+2025-12-20 11:26:40,022 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=200, using 1 core(s)
+2025-12-20 11:26:40,090 - feestimator - INFO - [he] [approximate pii] done with pii batch
+2025-12-20 11:26:40,090 - feestimator - INFO - [he] leverage range 0.1379 to 0.2873
+2025-12-20 11:26:40,091 - feestimator - INFO - [he] variance of residuals 0.6317
+2025-12-20 11:26:40,091 - feestimator - INFO - [he] [approximate trace] ndraws=10
+2025-12-20 11:26:40,092 - feestimator - DEBUG - [he] [approximate trace] step 1/10 done
+2025-12-20 11:26:40,092 - feestimator - DEBUG - [he] [approximate trace] step 2/10 done
+2025-12-20 11:26:40,093 - feestimator - DEBUG - [he] [approximate trace] step 3/10 done
+2025-12-20 11:26:40,093 - feestimator - DEBUG - [he] [approximate trace] step 4/10 done
+2025-12-20 11:26:40,093 - feestimator - DEBUG - [he] [approximate trace] step 5/10 done
+2025-12-20 11:26:40,094 - feestimator - DEBUG - [he] [approximate trace] step 6/10 done
+2025-12-20 11:26:40,094 - feestimator - DEBUG - [he] [approximate trace] step 7/10 done
+2025-12-20 11:26:40,094 - feestimator - DEBUG - [he] [approximate trace] step 8/10 done
+2025-12-20 11:26:40,095 - feestimator - DEBUG - [he] [approximate trace] step 9/10 done
+2025-12-20 11:26:40,095 - feestimator - DEBUG - [he] [approximate trace] step 10/10 done
+2025-12-20 11:26:40,095 - feestimator - INFO - [fe] VARIANCES
+2025-12-20 11:26:40,095 - feestimator - INFO - var(psi)_fe=0.7868
+2025-12-20 11:26:40,095 - feestimator - INFO - [fe] COVARIANCES
+2025-12-20 11:26:40,095 - feestimator - INFO - cov(psi, alpha)_fe=0.1877
+2025-12-20 11:26:40,095 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-20 11:26:40,095 - feestimator - INFO - tr_var(psi)_ho=0.0088 (sd=6.0531e-03)
+2025-12-20 11:26:40,095 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-20 11:26:40,095 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.0047 (sd=5.8509e-03)
+2025-12-20 11:26:40,095 - feestimator - INFO - [ho] VARIANCES
+2025-12-20 11:26:40,095 - feestimator - INFO - var(psi)_ho=0.7812
+2025-12-20 11:26:40,095 - feestimator - INFO - [ho] COVARIANCES
+2025-12-20 11:26:40,095 - feestimator - INFO - cov(psi, alpha)_ho=0.1907
+2025-12-20 11:26:40,095 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-20 11:26:40,095 - feestimator - INFO - tr_var(psi)_he=0.0049 (sd=5.0813e-03)
+2025-12-20 11:26:40,095 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-20 11:26:40,095 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0020 (sd=2.9962e-03)
+2025-12-20 11:26:40,095 - feestimator - INFO - [he] VARIANCES
+2025-12-20 11:26:40,095 - feestimator - INFO - var(psi)_he=0.7819
+2025-12-20 11:26:40,095 - feestimator - INFO - [he] COVARIANCES
+2025-12-20 11:26:40,095 - feestimator - INFO - cov(psi, alpha)_he=0.1897
+2025-12-20 11:26:40,095 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-20 11:26:40,095 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-20 11:26:58,541 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-20 11:26:58,541 - feestimator - INFO - preparing data
+2025-12-20 11:26:58,542 - feestimator - INFO - data firms=40 workers=1913 observations=9565
+2025-12-20 11:26:58,543 - feestimator - INFO - data movers=1780 stayers=133
+2025-12-20 11:26:58,546 - feestimator - INFO - preparing linear solver
+2025-12-20 11:26:58,549 - feestimator - INFO - total variance: 2.2724
+2025-12-20 11:26:58,549 - feestimator - INFO - estimating firm and worker effects
+2025-12-20 11:26:58,549 - feestimator - INFO - solver time: 0.0003 seconds
+2025-12-20 11:26:58,549 - feestimator - INFO - expected total time: 0.0012 minutes
+2025-12-20 11:26:58,549 - feestimator - INFO - fixed effect R-square 0.7770
+2025-12-20 11:26:58,549 - feestimator - INFO - [fe] variance of residuals 0.5070
+2025-12-20 11:26:58,550 - feestimator - INFO - starting plug-in estimation
+2025-12-20 11:26:58,550 - feestimator - INFO - [fe]
+2025-12-20 11:26:58,550 - feestimator - INFO - var(psi)_fe=0.7868
+2025-12-20 11:26:58,550 - feestimator - INFO - cov(psi, alpha)_fe=0.1877
+2025-12-20 11:26:58,550 - feestimator - INFO - [ho] variance of residuals 0.6370
+2025-12-20 11:26:58,550 - feestimator - INFO - [ho] [approximate trace] ndraws=10
+2025-12-20 11:26:58,551 - feestimator - DEBUG - [ho] [approximate trace] step 1/10 done
+2025-12-20 11:26:58,551 - feestimator - DEBUG - [ho] [approximate trace] step 2/10 done
+2025-12-20 11:26:58,551 - feestimator - DEBUG - [ho] [approximate trace] step 3/10 done
+2025-12-20 11:26:58,552 - feestimator - DEBUG - [ho] [approximate trace] step 4/10 done
+2025-12-20 11:26:58,552 - feestimator - DEBUG - [ho] [approximate trace] step 5/10 done
+2025-12-20 11:26:58,553 - feestimator - DEBUG - [ho] [approximate trace] step 6/10 done
+2025-12-20 11:26:58,553 - feestimator - DEBUG - [ho] [approximate trace] step 7/10 done
+2025-12-20 11:26:58,553 - feestimator - DEBUG - [ho] [approximate trace] step 8/10 done
+2025-12-20 11:26:58,554 - feestimator - DEBUG - [ho] [approximate trace] step 9/10 done
+2025-12-20 11:26:58,555 - feestimator - DEBUG - [ho] [approximate trace] step 10/10 done
+2025-12-20 11:26:58,555 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=200, using 1 core(s)
+2025-12-20 11:26:58,619 - feestimator - INFO - [he] [approximate pii] done with pii batch
+2025-12-20 11:26:58,619 - feestimator - INFO - [he] leverage range 0.1323 to 0.2897
+2025-12-20 11:26:58,620 - feestimator - INFO - [he] variance of residuals 0.6324
+2025-12-20 11:26:58,620 - feestimator - INFO - [he] [approximate trace] ndraws=10
+2025-12-20 11:26:58,621 - feestimator - DEBUG - [he] [approximate trace] step 1/10 done
+2025-12-20 11:26:58,621 - feestimator - DEBUG - [he] [approximate trace] step 2/10 done
+2025-12-20 11:26:58,622 - feestimator - DEBUG - [he] [approximate trace] step 3/10 done
+2025-12-20 11:26:58,622 - feestimator - DEBUG - [he] [approximate trace] step 4/10 done
+2025-12-20 11:26:58,622 - feestimator - DEBUG - [he] [approximate trace] step 5/10 done
+2025-12-20 11:26:58,623 - feestimator - DEBUG - [he] [approximate trace] step 6/10 done
+2025-12-20 11:26:58,623 - feestimator - DEBUG - [he] [approximate trace] step 7/10 done
+2025-12-20 11:26:58,623 - feestimator - DEBUG - [he] [approximate trace] step 8/10 done
+2025-12-20 11:26:58,624 - feestimator - DEBUG - [he] [approximate trace] step 9/10 done
+2025-12-20 11:26:58,624 - feestimator - DEBUG - [he] [approximate trace] step 10/10 done
+2025-12-20 11:26:58,624 - feestimator - INFO - [fe] VARIANCES
+2025-12-20 11:26:58,624 - feestimator - INFO - var(psi)_fe=0.7868
+2025-12-20 11:26:58,624 - feestimator - INFO - [fe] COVARIANCES
+2025-12-20 11:26:58,624 - feestimator - INFO - cov(psi, alpha)_fe=0.1877
+2025-12-20 11:26:58,624 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-20 11:26:58,624 - feestimator - INFO - tr_var(psi)_ho=0.0071 (sd=6.7622e-03)
+2025-12-20 11:26:58,624 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-20 11:26:58,624 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.0032 (sd=6.6177e-03)
+2025-12-20 11:26:58,624 - feestimator - INFO - [ho] VARIANCES
+2025-12-20 11:26:58,624 - feestimator - INFO - var(psi)_ho=0.7823
+2025-12-20 11:26:58,624 - feestimator - INFO - [ho] COVARIANCES
+2025-12-20 11:26:58,624 - feestimator - INFO - cov(psi, alpha)_ho=0.1897
+2025-12-20 11:26:58,624 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-20 11:26:58,624 - feestimator - INFO - tr_var(psi)_he=0.0077 (sd=4.6170e-03)
+2025-12-20 11:26:58,624 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-20 11:26:58,624 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0038 (sd=3.8797e-03)
+2025-12-20 11:26:58,624 - feestimator - INFO - [he] VARIANCES
+2025-12-20 11:26:58,624 - feestimator - INFO - var(psi)_he=0.7791
+2025-12-20 11:26:58,624 - feestimator - INFO - [he] COVARIANCES
+2025-12-20 11:26:58,624 - feestimator - INFO - cov(psi, alpha)_he=0.1915
+2025-12-20 11:26:58,624 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-20 11:26:58,624 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-26 12:00:29,475 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-26 12:00:29,475 - feestimator - INFO - preparing data
+2025-12-26 12:00:29,476 - feestimator - INFO - data firms=1749 workers=9110 observations=12919
+2025-12-26 12:01:05,941 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-26 12:01:05,941 - feestimator - INFO - preparing data
+2025-12-26 12:01:05,942 - feestimator - INFO - data firms=1749 workers=9110 observations=12919
+2025-12-26 12:01:05,944 - feestimator - INFO - data movers=3274 stayers=5836
+2025-12-26 12:01:05,952 - feestimator - INFO - preparing linear solver
+2025-12-26 12:01:05,960 - feestimator - INFO - total variance: 2.9936
+2025-12-26 12:01:05,960 - feestimator - INFO - estimating firm and worker effects
+2025-12-26 12:01:05,962 - feestimator - INFO - solver time: 0.0015 seconds
+2025-12-26 12:01:05,962 - feestimator - INFO - expected total time: 0.0055 minutes
+2025-12-26 12:01:05,962 - feestimator - INFO - fixed effect R-square 0.9802
+2025-12-26 12:01:05,962 - feestimator - INFO - [fe] variance of residuals 0.0592
+2025-12-26 12:01:05,962 - feestimator - INFO - starting plug-in estimation
+2025-12-26 12:01:05,962 - feestimator - INFO - [fe]
+2025-12-26 12:01:05,962 - feestimator - INFO - var(psi)_fe=1.1332
+2025-12-26 12:01:05,962 - feestimator - INFO - cov(psi, alpha)_fe=0.2222
+2025-12-26 12:01:05,962 - feestimator - INFO - [ho] variance of residuals 0.3710
+2025-12-26 12:01:05,962 - feestimator - INFO - [ho] [approximate trace] ndraws=10
+2025-12-26 12:01:05,967 - feestimator - DEBUG - [ho] [approximate trace] step 1/10 done
+2025-12-26 12:01:05,970 - feestimator - DEBUG - [ho] [approximate trace] step 2/10 done
+2025-12-26 12:01:05,971 - feestimator - DEBUG - [ho] [approximate trace] step 3/10 done
+2025-12-26 12:01:05,973 - feestimator - DEBUG - [ho] [approximate trace] step 4/10 done
+2025-12-26 12:01:05,974 - feestimator - DEBUG - [ho] [approximate trace] step 5/10 done
+2025-12-26 12:01:05,976 - feestimator - DEBUG - [ho] [approximate trace] step 6/10 done
+2025-12-26 12:01:05,977 - feestimator - DEBUG - [ho] [approximate trace] step 7/10 done
+2025-12-26 12:01:05,978 - feestimator - DEBUG - [ho] [approximate trace] step 8/10 done
+2025-12-26 12:01:05,979 - feestimator - DEBUG - [ho] [approximate trace] step 9/10 done
+2025-12-26 12:01:05,980 - feestimator - DEBUG - [ho] [approximate trace] step 10/10 done
+2025-12-26 12:01:05,980 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=200, using 1 core(s)
+2025-12-26 12:01:06,162 - feestimator - INFO - [he] [approximate pii] done with pii batch
+2025-12-26 12:01:06,162 - feestimator - INFO - [he] leverage range 0.4118 to 0.9054
+2025-12-26 12:01:06,164 - feestimator - INFO - [he] variance of residuals 0.3710
+2025-12-26 12:01:06,164 - feestimator - INFO - [he] [approximate trace] ndraws=10
+2025-12-26 12:01:06,166 - feestimator - DEBUG - [he] [approximate trace] step 1/10 done
+2025-12-26 12:01:06,167 - feestimator - DEBUG - [he] [approximate trace] step 2/10 done
+2025-12-26 12:01:06,170 - feestimator - DEBUG - [he] [approximate trace] step 3/10 done
+2025-12-26 12:01:06,172 - feestimator - DEBUG - [he] [approximate trace] step 4/10 done
+2025-12-26 12:01:06,173 - feestimator - DEBUG - [he] [approximate trace] step 5/10 done
+2025-12-26 12:01:06,175 - feestimator - DEBUG - [he] [approximate trace] step 6/10 done
+2025-12-26 12:01:06,178 - feestimator - DEBUG - [he] [approximate trace] step 7/10 done
+2025-12-26 12:01:06,180 - feestimator - DEBUG - [he] [approximate trace] step 8/10 done
+2025-12-26 12:01:06,181 - feestimator - DEBUG - [he] [approximate trace] step 9/10 done
+2025-12-26 12:01:06,183 - feestimator - DEBUG - [he] [approximate trace] step 10/10 done
+2025-12-26 12:01:06,183 - feestimator - INFO - [fe] VARIANCES
+2025-12-26 12:01:06,183 - feestimator - INFO - var(psi)_fe=1.1332
+2025-12-26 12:01:06,183 - feestimator - INFO - [fe] COVARIANCES
+2025-12-26 12:01:06,183 - feestimator - INFO - cov(psi, alpha)_fe=0.2222
+2025-12-26 12:01:06,183 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-26 12:01:06,183 - feestimator - INFO - tr_var(psi)_ho=0.6591 (sd=6.9588e-02)
+2025-12-26 12:01:06,183 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-26 12:01:06,183 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.5239 (sd=6.9677e-02)
+2025-12-26 12:01:06,184 - feestimator - INFO - [ho] VARIANCES
+2025-12-26 12:01:06,184 - feestimator - INFO - var(psi)_ho=0.8887
+2025-12-26 12:01:06,184 - feestimator - INFO - [ho] COVARIANCES
+2025-12-26 12:01:06,184 - feestimator - INFO - cov(psi, alpha)_ho=0.4166
+2025-12-26 12:01:06,184 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-26 12:01:06,184 - feestimator - INFO - tr_var(psi)_he=0.2731 (sd=3.2371e-02)
+2025-12-26 12:01:06,184 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-26 12:01:06,184 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.2282 (sd=3.1395e-02)
+2025-12-26 12:01:06,184 - feestimator - INFO - [he] VARIANCES
+2025-12-26 12:01:06,184 - feestimator - INFO - var(psi)_he=0.8601
+2025-12-26 12:01:06,184 - feestimator - INFO - [he] COVARIANCES
+2025-12-26 12:01:06,184 - feestimator - INFO - cov(psi, alpha)_he=0.4504
+2025-12-26 12:01:06,184 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-26 12:01:06,184 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-26 12:01:29,723 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-26 12:01:29,723 - feestimator - INFO - preparing data
+2025-12-26 12:01:29,724 - feestimator - INFO - data firms=1749 workers=9110 observations=12919
+2025-12-26 12:01:29,724 - feestimator - INFO - data movers=3274 stayers=5836
+2025-12-26 12:01:29,728 - feestimator - INFO - preparing linear solver
+2025-12-26 12:01:29,734 - feestimator - INFO - total variance: 2.9936
+2025-12-26 12:01:29,735 - feestimator - INFO - estimating firm and worker effects
+2025-12-26 12:01:29,736 - feestimator - INFO - solver time: 0.0016 seconds
+2025-12-26 12:01:29,736 - feestimator - INFO - expected total time: 0.0059 minutes
+2025-12-26 12:01:29,737 - feestimator - INFO - fixed effect R-square 0.9802
+2025-12-26 12:01:29,737 - feestimator - INFO - [fe] variance of residuals 0.0592
+2025-12-26 12:01:29,737 - feestimator - INFO - starting plug-in estimation
+2025-12-26 12:01:29,737 - feestimator - INFO - [fe]
+2025-12-26 12:01:29,737 - feestimator - INFO - var(psi)_fe=1.1332
+2025-12-26 12:01:29,738 - feestimator - INFO - cov(psi, alpha)_fe=0.2222
+2025-12-26 12:01:29,738 - feestimator - INFO - [ho] variance of residuals 0.3710
+2025-12-26 12:01:29,738 - feestimator - INFO - [ho] [approximate trace] ndraws=10
+2025-12-26 12:01:29,740 - feestimator - DEBUG - [ho] [approximate trace] step 1/10 done
+2025-12-26 12:01:29,742 - feestimator - DEBUG - [ho] [approximate trace] step 2/10 done
+2025-12-26 12:01:29,744 - feestimator - DEBUG - [ho] [approximate trace] step 3/10 done
+2025-12-26 12:01:29,745 - feestimator - DEBUG - [ho] [approximate trace] step 4/10 done
+2025-12-26 12:01:29,748 - feestimator - DEBUG - [ho] [approximate trace] step 5/10 done
+2025-12-26 12:01:29,750 - feestimator - DEBUG - [ho] [approximate trace] step 6/10 done
+2025-12-26 12:01:29,752 - feestimator - DEBUG - [ho] [approximate trace] step 7/10 done
+2025-12-26 12:01:29,754 - feestimator - DEBUG - [ho] [approximate trace] step 8/10 done
+2025-12-26 12:01:29,756 - feestimator - DEBUG - [ho] [approximate trace] step 9/10 done
+2025-12-26 12:01:29,758 - feestimator - DEBUG - [ho] [approximate trace] step 10/10 done
+2025-12-26 12:01:29,758 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=200, using 1 core(s)
+2025-12-26 12:01:29,946 - feestimator - INFO - [he] [approximate pii] done with pii batch
+2025-12-26 12:01:29,946 - feestimator - INFO - [he] leverage range 0.4249 to 0.9174
+2025-12-26 12:01:29,949 - feestimator - INFO - [he] variance of residuals 0.3733
+2025-12-26 12:01:29,949 - feestimator - INFO - [he] [approximate trace] ndraws=10
+2025-12-26 12:01:29,951 - feestimator - DEBUG - [he] [approximate trace] step 1/10 done
+2025-12-26 12:01:29,953 - feestimator - DEBUG - [he] [approximate trace] step 2/10 done
+2025-12-26 12:01:29,955 - feestimator - DEBUG - [he] [approximate trace] step 3/10 done
+2025-12-26 12:01:29,956 - feestimator - DEBUG - [he] [approximate trace] step 4/10 done
+2025-12-26 12:01:29,959 - feestimator - DEBUG - [he] [approximate trace] step 5/10 done
+2025-12-26 12:01:29,962 - feestimator - DEBUG - [he] [approximate trace] step 6/10 done
+2025-12-26 12:01:29,964 - feestimator - DEBUG - [he] [approximate trace] step 7/10 done
+2025-12-26 12:01:29,966 - feestimator - DEBUG - [he] [approximate trace] step 8/10 done
+2025-12-26 12:01:29,968 - feestimator - DEBUG - [he] [approximate trace] step 9/10 done
+2025-12-26 12:01:29,970 - feestimator - DEBUG - [he] [approximate trace] step 10/10 done
+2025-12-26 12:01:29,970 - feestimator - INFO - [fe] VARIANCES
+2025-12-26 12:01:29,970 - feestimator - INFO - var(psi)_fe=1.1332
+2025-12-26 12:01:29,970 - feestimator - INFO - [fe] COVARIANCES
+2025-12-26 12:01:29,970 - feestimator - INFO - cov(psi, alpha)_fe=0.2222
+2025-12-26 12:01:29,970 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-26 12:01:29,970 - feestimator - INFO - tr_var(psi)_ho=0.6794 (sd=4.0028e-02)
+2025-12-26 12:01:29,970 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-26 12:01:29,970 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.5442 (sd=3.9996e-02)
+2025-12-26 12:01:29,970 - feestimator - INFO - [ho] VARIANCES
+2025-12-26 12:01:29,970 - feestimator - INFO - var(psi)_ho=0.8811
+2025-12-26 12:01:29,970 - feestimator - INFO - [ho] COVARIANCES
+2025-12-26 12:01:29,970 - feestimator - INFO - cov(psi, alpha)_ho=0.4241
+2025-12-26 12:01:29,970 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-26 12:01:29,970 - feestimator - INFO - tr_var(psi)_he=0.2831 (sd=6.0570e-02)
+2025-12-26 12:01:29,970 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-26 12:01:29,970 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.2312 (sd=6.0677e-02)
+2025-12-26 12:01:29,970 - feestimator - INFO - [he] VARIANCES
+2025-12-26 12:01:29,970 - feestimator - INFO - var(psi)_he=0.8501
+2025-12-26 12:01:29,970 - feestimator - INFO - [he] COVARIANCES
+2025-12-26 12:01:29,970 - feestimator - INFO - cov(psi, alpha)_he=0.4535
+2025-12-26 12:01:29,971 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-26 12:01:29,971 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-26 14:07:49,090 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-26 14:07:49,090 - feestimator - INFO - preparing data
+2025-12-26 14:07:49,091 - feestimator - INFO - data firms=1749 workers=9110 observations=12919
+2025-12-26 14:07:49,092 - feestimator - INFO - data movers=3274 stayers=5836
+2025-12-26 14:07:49,096 - feestimator - INFO - preparing linear solver
+2025-12-26 14:07:49,102 - feestimator - INFO - total variance: 2.9936
+2025-12-26 14:07:49,102 - feestimator - INFO - estimating firm and worker effects
+2025-12-26 14:07:49,104 - feestimator - INFO - solver time: 0.0016 seconds
+2025-12-26 14:07:49,104 - feestimator - INFO - expected total time: 0.0058 minutes
+2025-12-26 14:07:49,104 - feestimator - INFO - fixed effect R-square 0.9802
+2025-12-26 14:07:49,104 - feestimator - INFO - [fe] variance of residuals 0.0592
+2025-12-26 14:07:49,104 - feestimator - INFO - starting plug-in estimation
+2025-12-26 14:07:49,104 - feestimator - INFO - [fe]
+2025-12-26 14:07:49,104 - feestimator - INFO - var(psi)_fe=1.1332
+2025-12-26 14:07:49,105 - feestimator - INFO - cov(psi, alpha)_fe=0.2222
+2025-12-26 14:07:49,105 - feestimator - INFO - [ho] variance of residuals 0.3710
+2025-12-26 14:07:49,105 - feestimator - INFO - [ho] [approximate trace] ndraws=10
+2025-12-26 14:07:49,108 - feestimator - DEBUG - [ho] [approximate trace] step 1/10 done
+2025-12-26 14:07:49,109 - feestimator - DEBUG - [ho] [approximate trace] step 2/10 done
+2025-12-26 14:07:49,111 - feestimator - DEBUG - [ho] [approximate trace] step 3/10 done
+2025-12-26 14:07:49,112 - feestimator - DEBUG - [ho] [approximate trace] step 4/10 done
+2025-12-26 14:07:49,114 - feestimator - DEBUG - [ho] [approximate trace] step 5/10 done
+2025-12-26 14:07:49,115 - feestimator - DEBUG - [ho] [approximate trace] step 6/10 done
+2025-12-26 14:07:49,116 - feestimator - DEBUG - [ho] [approximate trace] step 7/10 done
+2025-12-26 14:07:49,117 - feestimator - DEBUG - [ho] [approximate trace] step 8/10 done
+2025-12-26 14:07:49,118 - feestimator - DEBUG - [ho] [approximate trace] step 9/10 done
+2025-12-26 14:07:49,119 - feestimator - DEBUG - [ho] [approximate trace] step 10/10 done
+2025-12-26 14:07:49,120 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=200, using 1 core(s)
+2025-12-26 14:07:49,293 - feestimator - INFO - [he] [approximate pii] done with pii batch
+2025-12-26 14:07:49,293 - feestimator - INFO - [he] leverage range 0.4235 to 0.8983
+2025-12-26 14:07:49,295 - feestimator - INFO - [he] variance of residuals 0.3722
+2025-12-26 14:07:49,295 - feestimator - INFO - [he] [approximate trace] ndraws=10
+2025-12-26 14:07:49,297 - feestimator - DEBUG - [he] [approximate trace] step 1/10 done
+2025-12-26 14:07:49,299 - feestimator - DEBUG - [he] [approximate trace] step 2/10 done
+2025-12-26 14:07:49,300 - feestimator - DEBUG - [he] [approximate trace] step 3/10 done
+2025-12-26 14:07:49,301 - feestimator - DEBUG - [he] [approximate trace] step 4/10 done
+2025-12-26 14:07:49,303 - feestimator - DEBUG - [he] [approximate trace] step 5/10 done
+2025-12-26 14:07:49,305 - feestimator - DEBUG - [he] [approximate trace] step 6/10 done
+2025-12-26 14:07:49,306 - feestimator - DEBUG - [he] [approximate trace] step 7/10 done
+2025-12-26 14:07:49,307 - feestimator - DEBUG - [he] [approximate trace] step 8/10 done
+2025-12-26 14:07:49,309 - feestimator - DEBUG - [he] [approximate trace] step 9/10 done
+2025-12-26 14:07:49,310 - feestimator - DEBUG - [he] [approximate trace] step 10/10 done
+2025-12-26 14:07:49,310 - feestimator - INFO - [fe] VARIANCES
+2025-12-26 14:07:49,310 - feestimator - INFO - var(psi)_fe=1.1332
+2025-12-26 14:07:49,310 - feestimator - INFO - [fe] COVARIANCES
+2025-12-26 14:07:49,310 - feestimator - INFO - cov(psi, alpha)_fe=0.2222
+2025-12-26 14:07:49,310 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-26 14:07:49,310 - feestimator - INFO - tr_var(psi)_ho=0.6591 (sd=6.9588e-02)
+2025-12-26 14:07:49,310 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-26 14:07:49,310 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.5239 (sd=6.9677e-02)
+2025-12-26 14:07:49,310 - feestimator - INFO - [ho] VARIANCES
+2025-12-26 14:07:49,310 - feestimator - INFO - var(psi)_ho=0.8887
+2025-12-26 14:07:49,310 - feestimator - INFO - [ho] COVARIANCES
+2025-12-26 14:07:49,310 - feestimator - INFO - cov(psi, alpha)_ho=0.4166
+2025-12-26 14:07:49,310 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-26 14:07:49,310 - feestimator - INFO - tr_var(psi)_he=0.2724 (sd=3.5022e-02)
+2025-12-26 14:07:49,310 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-26 14:07:49,310 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.2281 (sd=3.3885e-02)
+2025-12-26 14:07:49,310 - feestimator - INFO - [he] VARIANCES
+2025-12-26 14:07:49,310 - feestimator - INFO - var(psi)_he=0.8608
+2025-12-26 14:07:49,310 - feestimator - INFO - [he] COVARIANCES
+2025-12-26 14:07:49,310 - feestimator - INFO - cov(psi, alpha)_he=0.4504
+2025-12-26 14:07:49,310 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-26 14:07:49,310 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-26 21:19:42,698 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-26 21:19:42,698 - feestimator - INFO - preparing data
+2025-12-26 21:19:42,699 - feestimator - INFO - data firms=1006 workers=5854 observations=13793
+2025-12-26 21:19:42,700 - feestimator - INFO - data movers=5854 stayers=0
+2025-12-26 21:19:42,706 - feestimator - INFO - preparing linear solver
+2025-12-26 21:19:42,713 - feestimator - INFO - total variance: 3.2021
+2025-12-26 21:19:42,715 - feestimator - INFO - estimating firm and worker effects
+2025-12-26 21:19:42,717 - feestimator - INFO - solver time: 0.0011 seconds
+2025-12-26 21:19:42,717 - feestimator - INFO - expected total time: 0.0049 minutes
+2025-12-26 21:19:42,717 - feestimator - INFO - fixed effect R-square 0.9343
+2025-12-26 21:19:42,717 - feestimator - INFO - [fe] variance of residuals 0.2105
+2025-12-26 21:19:42,717 - feestimator - INFO - starting plug-in estimation
+2025-12-26 21:19:42,718 - feestimator - INFO - [fe]
+2025-12-26 21:19:42,718 - feestimator - INFO - var(psi)_fe=1.0034
+2025-12-26 21:19:42,718 - feestimator - INFO - cov(psi, alpha)_fe=0.4031
+2025-12-26 21:19:42,718 - feestimator - INFO - [ho] variance of residuals 0.4187
+2025-12-26 21:19:42,718 - feestimator - INFO - [ho] [approximate trace] ndraws=5
+2025-12-26 21:19:42,722 - feestimator - DEBUG - [ho] [approximate trace] step 1/5 done
+2025-12-26 21:19:42,723 - feestimator - DEBUG - [ho] [approximate trace] step 2/5 done
+2025-12-26 21:19:42,725 - feestimator - DEBUG - [ho] [approximate trace] step 3/5 done
+2025-12-26 21:19:42,726 - feestimator - DEBUG - [ho] [approximate trace] step 4/5 done
+2025-12-26 21:19:42,727 - feestimator - DEBUG - [ho] [approximate trace] step 5/5 done
+2025-12-26 21:19:42,727 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=1000, using 4 core(s)
+2025-12-26 21:19:44,978 - feestimator - INFO - [he] leverage range 0.2564 to 0.7610
+2025-12-26 21:19:44,981 - feestimator - INFO - [he] variance of residuals 0.4071
+2025-12-26 21:19:44,981 - feestimator - INFO - [he] [approximate trace] ndraws=5
+2025-12-26 21:19:44,983 - feestimator - DEBUG - [he] [approximate trace] step 1/5 done
+2025-12-26 21:19:44,985 - feestimator - DEBUG - [he] [approximate trace] step 2/5 done
+2025-12-26 21:19:44,987 - feestimator - DEBUG - [he] [approximate trace] step 3/5 done
+2025-12-26 21:19:44,988 - feestimator - DEBUG - [he] [approximate trace] step 4/5 done
+2025-12-26 21:19:44,989 - feestimator - DEBUG - [he] [approximate trace] step 5/5 done
+2025-12-26 21:19:44,990 - feestimator - INFO - [fe] VARIANCES
+2025-12-26 21:19:44,990 - feestimator - INFO - var(psi)_fe=1.0034
+2025-12-26 21:19:44,990 - feestimator - INFO - [fe] COVARIANCES
+2025-12-26 21:19:44,990 - feestimator - INFO - cov(psi, alpha)_fe=0.4031
+2025-12-26 21:19:44,990 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-26 21:19:44,990 - feestimator - INFO - tr_var(psi)_ho=0.1311 (sd=8.7346e-03)
+2025-12-26 21:19:44,990 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-26 21:19:44,990 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.0581 (sd=8.7401e-03)
+2025-12-26 21:19:44,990 - feestimator - INFO - [ho] VARIANCES
+2025-12-26 21:19:44,990 - feestimator - INFO - var(psi)_ho=0.9485
+2025-12-26 21:19:44,990 - feestimator - INFO - [ho] COVARIANCES
+2025-12-26 21:19:44,990 - feestimator - INFO - cov(psi, alpha)_ho=0.4274
+2025-12-26 21:19:44,990 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-26 21:19:44,990 - feestimator - INFO - tr_var(psi)_he=0.0601 (sd=1.0762e-02)
+2025-12-26 21:19:44,990 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-26 21:19:44,990 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0277 (sd=3.7553e-03)
+2025-12-26 21:19:44,990 - feestimator - INFO - [he] VARIANCES
+2025-12-26 21:19:44,990 - feestimator - INFO - var(psi)_he=0.9433
+2025-12-26 21:19:44,990 - feestimator - INFO - [he] COVARIANCES
+2025-12-26 21:19:44,990 - feestimator - INFO - cov(psi, alpha)_he=0.4308
+2025-12-26 21:19:44,990 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-26 21:19:44,990 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-28 12:57:14,398 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-28 12:57:14,399 - feestimator - INFO - preparing data
+2025-12-28 12:57:14,400 - feestimator - INFO - data firms=1006 workers=5854 observations=13793
+2025-12-28 12:57:14,403 - feestimator - INFO - data movers=5854 stayers=0
+2025-12-28 12:57:14,411 - feestimator - INFO - preparing linear solver
+2025-12-28 12:57:14,422 - feestimator - INFO - total variance: 3.2021
+2025-12-28 12:57:14,422 - feestimator - INFO - estimating firm and worker effects
+2025-12-28 12:57:14,426 - feestimator - INFO - solver time: 0.0030 seconds
+2025-12-28 12:57:14,426 - feestimator - INFO - expected total time: 0.0131 minutes
+2025-12-28 12:57:14,426 - feestimator - INFO - fixed effect R-square 0.9343
+2025-12-28 12:57:14,426 - feestimator - INFO - [fe] variance of residuals 0.2105
+2025-12-28 12:57:14,426 - feestimator - INFO - starting plug-in estimation
+2025-12-28 12:57:14,426 - feestimator - INFO - [fe]
+2025-12-28 12:57:14,427 - feestimator - INFO - var(psi)_fe=1.0034
+2025-12-28 12:57:14,427 - feestimator - INFO - cov(psi, alpha)_fe=0.4031
+2025-12-28 12:57:14,427 - feestimator - INFO - [ho] variance of residuals 0.4187
+2025-12-28 12:57:14,427 - feestimator - INFO - [ho] [approximate trace] ndraws=5
+2025-12-28 12:57:14,434 - feestimator - DEBUG - [ho] [approximate trace] step 1/5 done
+2025-12-28 12:57:14,438 - feestimator - DEBUG - [ho] [approximate trace] step 2/5 done
+2025-12-28 12:57:14,441 - feestimator - DEBUG - [ho] [approximate trace] step 3/5 done
+2025-12-28 12:57:14,444 - feestimator - DEBUG - [ho] [approximate trace] step 4/5 done
+2025-12-28 12:57:14,446 - feestimator - DEBUG - [ho] [approximate trace] step 5/5 done
+2025-12-28 12:57:14,446 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=1000, using 4 core(s)
+2025-12-28 12:57:16,829 - feestimator - INFO - [he] leverage range 0.2564 to 0.7610
+2025-12-28 12:57:16,844 - feestimator - INFO - [he] variance of residuals 0.4071
+2025-12-28 12:57:16,844 - feestimator - INFO - [he] [approximate trace] ndraws=5
+2025-12-28 12:57:16,850 - feestimator - DEBUG - [he] [approximate trace] step 1/5 done
+2025-12-28 12:57:16,856 - feestimator - DEBUG - [he] [approximate trace] step 2/5 done
+2025-12-28 12:57:16,862 - feestimator - DEBUG - [he] [approximate trace] step 3/5 done
+2025-12-28 12:57:16,869 - feestimator - DEBUG - [he] [approximate trace] step 4/5 done
+2025-12-28 12:57:16,876 - feestimator - DEBUG - [he] [approximate trace] step 5/5 done
+2025-12-28 12:57:16,877 - feestimator - INFO - [fe] VARIANCES
+2025-12-28 12:57:16,877 - feestimator - INFO - var(psi)_fe=1.0034
+2025-12-28 12:57:16,877 - feestimator - INFO - [fe] COVARIANCES
+2025-12-28 12:57:16,877 - feestimator - INFO - cov(psi, alpha)_fe=0.4031
+2025-12-28 12:57:16,877 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-28 12:57:16,877 - feestimator - INFO - tr_var(psi)_ho=0.1391 (sd=1.1382e-02)
+2025-12-28 12:57:16,877 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-28 12:57:16,877 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.0662 (sd=1.1266e-02)
+2025-12-28 12:57:16,877 - feestimator - INFO - [ho] VARIANCES
+2025-12-28 12:57:16,877 - feestimator - INFO - var(psi)_ho=0.9451
+2025-12-28 12:57:16,877 - feestimator - INFO - [ho] COVARIANCES
+2025-12-28 12:57:16,877 - feestimator - INFO - cov(psi, alpha)_ho=0.4308
+2025-12-28 12:57:16,877 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-28 12:57:16,877 - feestimator - INFO - tr_var(psi)_he=0.0501 (sd=1.2576e-02)
+2025-12-28 12:57:16,877 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-28 12:57:16,877 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0227 (sd=6.2868e-03)
+2025-12-28 12:57:16,877 - feestimator - INFO - [he] VARIANCES
+2025-12-28 12:57:16,877 - feestimator - INFO - var(psi)_he=0.9533
+2025-12-28 12:57:16,877 - feestimator - INFO - [he] COVARIANCES
+2025-12-28 12:57:16,877 - feestimator - INFO - cov(psi, alpha)_he=0.4257
+2025-12-28 12:57:16,878 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-28 12:57:16,878 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-31 13:12:25,534 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-31 13:12:25,535 - feestimator - INFO - preparing data
+2025-12-31 13:12:25,535 - feestimator - INFO - data firms=101 workers=327 observations=701
+2025-12-31 13:12:25,537 - feestimator - INFO - data movers=327 stayers=0
+2025-12-31 13:12:25,542 - feestimator - INFO - preparing linear solver
+2025-12-31 13:12:25,546 - feestimator - INFO - total variance: 2.7138
+2025-12-31 13:12:25,546 - feestimator - INFO - estimating firm and worker effects
+2025-12-31 13:12:25,547 - feestimator - INFO - solver time: 0.0008 seconds
+2025-12-31 13:12:25,547 - feestimator - INFO - expected total time: 0.0035 minutes
+2025-12-31 13:12:25,547 - feestimator - INFO - fixed effect R-square 0.9489
+2025-12-31 13:12:25,547 - feestimator - INFO - [fe] variance of residuals 0.1397
+2025-12-31 13:12:25,547 - feestimator - INFO - starting plug-in estimation
+2025-12-31 13:12:25,547 - feestimator - INFO - [fe]
+2025-12-31 13:12:25,547 - feestimator - INFO - var(psi)_fe=0.9527
+2025-12-31 13:12:25,547 - feestimator - INFO - cov(psi, alpha)_fe=0.2640
+2025-12-31 13:12:25,547 - feestimator - INFO - [ho] variance of residuals 0.3573
+2025-12-31 13:12:25,547 - feestimator - INFO - [ho] [approximate trace] ndraws=5
+2025-12-31 13:12:25,550 - feestimator - DEBUG - [ho] [approximate trace] step 1/5 done
+2025-12-31 13:12:25,551 - feestimator - DEBUG - [ho] [approximate trace] step 2/5 done
+2025-12-31 13:12:25,553 - feestimator - DEBUG - [ho] [approximate trace] step 3/5 done
+2025-12-31 13:12:25,554 - feestimator - DEBUG - [ho] [approximate trace] step 4/5 done
+2025-12-31 13:12:25,555 - feestimator - DEBUG - [ho] [approximate trace] step 5/5 done
+2025-12-31 13:12:25,556 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=1000, using 4 core(s)
+2025-12-31 13:12:27,691 - feestimator - INFO - [he] leverage range 0.3993 to 0.7794
+2025-12-31 13:12:27,698 - feestimator - INFO - [he] variance of residuals 0.3513
+2025-12-31 13:12:27,698 - feestimator - INFO - [he] [approximate trace] ndraws=5
+2025-12-31 13:12:27,702 - feestimator - DEBUG - [he] [approximate trace] step 1/5 done
+2025-12-31 13:12:27,704 - feestimator - DEBUG - [he] [approximate trace] step 2/5 done
+2025-12-31 13:12:27,705 - feestimator - DEBUG - [he] [approximate trace] step 3/5 done
+2025-12-31 13:12:27,708 - feestimator - DEBUG - [he] [approximate trace] step 4/5 done
+2025-12-31 13:12:27,710 - feestimator - DEBUG - [he] [approximate trace] step 5/5 done
+2025-12-31 13:12:27,710 - feestimator - INFO - [fe] VARIANCES
+2025-12-31 13:12:27,710 - feestimator - INFO - var(psi)_fe=0.9527
+2025-12-31 13:12:27,710 - feestimator - INFO - [fe] COVARIANCES
+2025-12-31 13:12:27,710 - feestimator - INFO - cov(psi, alpha)_fe=0.2640
+2025-12-31 13:12:27,710 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-31 13:12:27,710 - feestimator - INFO - tr_var(psi)_ho=0.2890 (sd=3.5992e-02)
+2025-12-31 13:12:27,710 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-31 13:12:27,710 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.1469 (sd=3.5577e-02)
+2025-12-31 13:12:27,710 - feestimator - INFO - [ho] VARIANCES
+2025-12-31 13:12:27,710 - feestimator - INFO - var(psi)_ho=0.8494
+2025-12-31 13:12:27,710 - feestimator - INFO - [ho] COVARIANCES
+2025-12-31 13:12:27,710 - feestimator - INFO - cov(psi, alpha)_ho=0.3164
+2025-12-31 13:12:27,710 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-31 13:12:27,710 - feestimator - INFO - tr_var(psi)_he=0.0846 (sd=3.6622e-02)
+2025-12-31 13:12:27,710 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-31 13:12:27,711 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0304 (sd=3.9627e-02)
+2025-12-31 13:12:27,711 - feestimator - INFO - [he] VARIANCES
+2025-12-31 13:12:27,711 - feestimator - INFO - var(psi)_he=0.8680
+2025-12-31 13:12:27,711 - feestimator - INFO - [he] COVARIANCES
+2025-12-31 13:12:27,711 - feestimator - INFO - cov(psi, alpha)_he=0.2944
+2025-12-31 13:12:27,711 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-31 13:12:27,711 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2025-12-31 14:15:57,653 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2025-12-31 14:15:57,653 - feestimator - INFO - preparing data
+2025-12-31 14:15:57,653 - feestimator - INFO - data firms=101 workers=327 observations=701
+2025-12-31 14:15:57,654 - feestimator - INFO - data movers=327 stayers=0
+2025-12-31 14:15:57,656 - feestimator - INFO - preparing linear solver
+2025-12-31 14:15:57,660 - feestimator - INFO - total variance: 2.7138
+2025-12-31 14:15:57,660 - feestimator - INFO - estimating firm and worker effects
+2025-12-31 14:15:57,661 - feestimator - INFO - solver time: 0.0007 seconds
+2025-12-31 14:15:57,661 - feestimator - INFO - expected total time: 0.0029 minutes
+2025-12-31 14:15:57,661 - feestimator - INFO - fixed effect R-square 0.9489
+2025-12-31 14:15:57,661 - feestimator - INFO - [fe] variance of residuals 0.1397
+2025-12-31 14:15:57,662 - feestimator - INFO - starting plug-in estimation
+2025-12-31 14:15:57,662 - feestimator - INFO - [fe]
+2025-12-31 14:15:57,662 - feestimator - INFO - var(psi)_fe=0.9527
+2025-12-31 14:15:57,662 - feestimator - INFO - cov(psi, alpha)_fe=0.2640
+2025-12-31 14:15:57,662 - feestimator - INFO - [ho] variance of residuals 0.3573
+2025-12-31 14:15:57,662 - feestimator - INFO - [ho] [approximate trace] ndraws=5
+2025-12-31 14:15:57,664 - feestimator - DEBUG - [ho] [approximate trace] step 1/5 done
+2025-12-31 14:15:57,665 - feestimator - DEBUG - [ho] [approximate trace] step 2/5 done
+2025-12-31 14:15:57,665 - feestimator - DEBUG - [ho] [approximate trace] step 3/5 done
+2025-12-31 14:15:57,666 - feestimator - DEBUG - [ho] [approximate trace] step 4/5 done
+2025-12-31 14:15:57,666 - feestimator - DEBUG - [ho] [approximate trace] step 5/5 done
+2025-12-31 14:15:57,667 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=1000, using 4 core(s)
+2025-12-31 14:15:59,636 - feestimator - INFO - [he] leverage range 0.3993 to 0.7794
+2025-12-31 14:15:59,643 - feestimator - INFO - [he] variance of residuals 0.3513
+2025-12-31 14:15:59,643 - feestimator - INFO - [he] [approximate trace] ndraws=5
+2025-12-31 14:15:59,645 - feestimator - DEBUG - [he] [approximate trace] step 1/5 done
+2025-12-31 14:15:59,647 - feestimator - DEBUG - [he] [approximate trace] step 2/5 done
+2025-12-31 14:15:59,650 - feestimator - DEBUG - [he] [approximate trace] step 3/5 done
+2025-12-31 14:15:59,650 - feestimator - DEBUG - [he] [approximate trace] step 4/5 done
+2025-12-31 14:15:59,651 - feestimator - DEBUG - [he] [approximate trace] step 5/5 done
+2025-12-31 14:15:59,651 - feestimator - INFO - [fe] VARIANCES
+2025-12-31 14:15:59,651 - feestimator - INFO - var(psi)_fe=0.9527
+2025-12-31 14:15:59,651 - feestimator - INFO - [fe] COVARIANCES
+2025-12-31 14:15:59,651 - feestimator - INFO - cov(psi, alpha)_fe=0.2640
+2025-12-31 14:15:59,651 - feestimator - INFO - [ho] VARIANCE TRACES
+2025-12-31 14:15:59,651 - feestimator - INFO - tr_var(psi)_ho=0.2890 (sd=3.5992e-02)
+2025-12-31 14:15:59,651 - feestimator - INFO - [ho] COVARIANCE TRACES
+2025-12-31 14:15:59,651 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.1469 (sd=3.5577e-02)
+2025-12-31 14:15:59,651 - feestimator - INFO - [ho] VARIANCES
+2025-12-31 14:15:59,651 - feestimator - INFO - var(psi)_ho=0.8494
+2025-12-31 14:15:59,651 - feestimator - INFO - [ho] COVARIANCES
+2025-12-31 14:15:59,651 - feestimator - INFO - cov(psi, alpha)_ho=0.3164
+2025-12-31 14:15:59,651 - feestimator - INFO - [he] VARIANCE TRACES
+2025-12-31 14:15:59,651 - feestimator - INFO - tr_var(psi)_he=0.0846 (sd=3.6622e-02)
+2025-12-31 14:15:59,652 - feestimator - INFO - [he] COVARIANCE TRACES
+2025-12-31 14:15:59,652 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0304 (sd=3.9627e-02)
+2025-12-31 14:15:59,652 - feestimator - INFO - [he] VARIANCES
+2025-12-31 14:15:59,652 - feestimator - INFO - var(psi)_he=0.8680
+2025-12-31 14:15:59,652 - feestimator - INFO - [he] COVARIANCES
+2025-12-31 14:15:59,652 - feestimator - INFO - cov(psi, alpha)_he=0.2944
+2025-12-31 14:15:59,652 - feestimator - INFO - outputfile=None, so results not saved
+2025-12-31 14:15:59,652 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2026-01-04 11:47:36,061 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2026-01-04 11:47:36,064 - feestimator - INFO - preparing data
+2026-01-04 11:47:36,156 - feestimator - INFO - data firms=99426 workers=343067 observations=742085
+2026-01-04 11:47:36,323 - feestimator - INFO - data movers=343067 stayers=0
+2026-01-04 11:47:36,475 - feestimator - INFO - preparing linear solver
+2026-01-04 11:47:36,613 - feestimator - INFO - total variance: 2.6309
+2026-01-04 11:47:36,613 - feestimator - INFO - estimating firm and worker effects
+2026-01-04 11:47:36,673 - feestimator - INFO - solver time: 0.0563 seconds
+2026-01-04 11:47:36,673 - feestimator - INFO - expected total time: 0.2439 minutes
+2026-01-04 11:47:36,677 - feestimator - INFO - fixed effect R-square 0.9430
+2026-01-04 11:47:36,678 - feestimator - INFO - [fe] variance of residuals 0.1500
+2026-01-04 11:47:36,679 - feestimator - INFO - starting plug-in estimation
+2026-01-04 11:47:36,679 - feestimator - INFO - [fe]
+2026-01-04 11:47:36,685 - feestimator - INFO - var(psi)_fe=0.9683
+2026-01-04 11:47:36,689 - feestimator - INFO - cov(psi, alpha)_fe=0.2694
+2026-01-04 11:47:36,690 - feestimator - INFO - [ho] variance of residuals 0.3716
+2026-01-04 11:47:36,690 - feestimator - INFO - [ho] [approximate trace] ndraws=5
+2026-01-04 11:47:36,754 - feestimator - DEBUG - [ho] [approximate trace] step 1/5 done
+2026-01-04 11:47:36,809 - feestimator - DEBUG - [ho] [approximate trace] step 2/5 done
+2026-01-04 11:47:36,867 - feestimator - DEBUG - [ho] [approximate trace] step 3/5 done
+2026-01-04 11:47:36,923 - feestimator - DEBUG - [ho] [approximate trace] step 4/5 done
+2026-01-04 11:47:36,980 - feestimator - DEBUG - [ho] [approximate trace] step 5/5 done
+2026-01-04 11:47:36,980 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=1000, using 4 core(s)
+2026-01-04 11:48:06,485 - feestimator - INFO - [he] leverage range 0.2903 to 0.8685
+2026-01-04 11:48:06,591 - feestimator - INFO - [he] variance of residuals 0.3633
+2026-01-04 11:48:06,591 - feestimator - INFO - [he] [approximate trace] ndraws=5
+2026-01-04 11:48:06,706 - feestimator - DEBUG - [he] [approximate trace] step 1/5 done
+2026-01-04 11:48:06,821 - feestimator - DEBUG - [he] [approximate trace] step 2/5 done
+2026-01-04 11:48:06,932 - feestimator - DEBUG - [he] [approximate trace] step 3/5 done
+2026-01-04 11:48:07,044 - feestimator - DEBUG - [he] [approximate trace] step 4/5 done
+2026-01-04 11:48:07,149 - feestimator - DEBUG - [he] [approximate trace] step 5/5 done
+2026-01-04 11:48:07,150 - feestimator - INFO - [fe] VARIANCES
+2026-01-04 11:48:07,150 - feestimator - INFO - var(psi)_fe=0.9683
+2026-01-04 11:48:07,150 - feestimator - INFO - [fe] COVARIANCES
+2026-01-04 11:48:07,150 - feestimator - INFO - cov(psi, alpha)_fe=0.2694
+2026-01-04 11:48:07,150 - feestimator - INFO - [ho] VARIANCE TRACES
+2026-01-04 11:48:07,150 - feestimator - INFO - tr_var(psi)_ho=0.2864 (sd=4.4708e-04)
+2026-01-04 11:48:07,150 - feestimator - INFO - [ho] COVARIANCE TRACES
+2026-01-04 11:48:07,150 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.1524 (sd=4.4753e-04)
+2026-01-04 11:48:07,150 - feestimator - INFO - [ho] VARIANCES
+2026-01-04 11:48:07,150 - feestimator - INFO - var(psi)_ho=0.8619
+2026-01-04 11:48:07,150 - feestimator - INFO - [ho] COVARIANCES
+2026-01-04 11:48:07,150 - feestimator - INFO - cov(psi, alpha)_ho=0.3260
+2026-01-04 11:48:07,150 - feestimator - INFO - [he] VARIANCE TRACES
+2026-01-04 11:48:07,150 - feestimator - INFO - tr_var(psi)_he=0.1064 (sd=2.6734e-03)
+2026-01-04 11:48:07,150 - feestimator - INFO - [he] COVARIANCE TRACES
+2026-01-04 11:48:07,150 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0569 (sd=1.4250e-03)
+2026-01-04 11:48:07,150 - feestimator - INFO - [he] VARIANCES
+2026-01-04 11:48:07,150 - feestimator - INFO - var(psi)_he=0.8619
+2026-01-04 11:48:07,150 - feestimator - INFO - [he] COVARIANCES
+2026-01-04 11:48:07,150 - feestimator - INFO - cov(psi, alpha)_he=0.3263
+2026-01-04 11:48:07,151 - feestimator - INFO - outputfile=None, so results not saved
+2026-01-04 11:48:07,151 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
+2026-01-04 20:46:53,770 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2026-01-04 20:46:53,770 - feestimator - INFO - preparing data
+2026-01-04 20:46:53,779 - feestimator - INFO - data firms=99426 workers=343067 observations=742085
+2026-01-04 20:46:53,818 - feestimator - INFO - data movers=343067 stayers=0
+2026-01-04 20:46:53,913 - feestimator - INFO - preparing linear solver
+2026-01-04 20:46:54,032 - feestimator - INFO - total variance: 2.6309
+2026-01-04 20:46:54,032 - feestimator - INFO - estimating firm and worker effects
+2026-01-04 20:46:54,084 - feestimator - INFO - solver time: 0.0482 seconds
+2026-01-04 20:46:54,084 - feestimator - INFO - expected total time: 0.2088 minutes
+2026-01-04 20:46:54,088 - feestimator - INFO - fixed effect R-square 0.9430
+2026-01-04 20:46:54,089 - feestimator - INFO - [fe] variance of residuals 0.1500
+2026-01-04 20:46:54,089 - feestimator - INFO - starting plug-in estimation
+2026-01-04 20:46:54,089 - feestimator - INFO - [fe]
+2026-01-04 20:46:54,090 - feestimator - INFO - var(psi)_fe=0.9683
+2026-01-04 20:46:54,095 - feestimator - INFO - cov(psi, alpha)_fe=0.2694
+2026-01-04 20:46:54,095 - feestimator - INFO - [ho] variance of residuals 0.3716
+2026-01-04 20:46:54,095 - feestimator - INFO - [ho] [approximate trace] ndraws=5
+2026-01-04 20:46:54,158 - feestimator - DEBUG - [ho] [approximate trace] step 1/5 done
+2026-01-04 20:46:54,222 - feestimator - DEBUG - [ho] [approximate trace] step 2/5 done
+2026-01-04 20:46:54,287 - feestimator - DEBUG - [ho] [approximate trace] step 3/5 done
+2026-01-04 20:46:54,352 - feestimator - DEBUG - [ho] [approximate trace] step 4/5 done
+2026-01-04 20:46:54,417 - feestimator - DEBUG - [ho] [approximate trace] step 5/5 done
+2026-01-04 20:46:54,418 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=1000, using 4 core(s)
+2026-01-04 20:46:55,282 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2026-01-04 20:46:55,282 - feestimator - INFO - preparing data
+2026-01-04 20:46:55,290 - feestimator - INFO - data firms=99426 workers=343067 observations=742085
+2026-01-04 20:46:55,347 - feestimator - INFO - data movers=343067 stayers=0
+2026-01-04 20:46:55,453 - feestimator - INFO - preparing linear solver
+2026-01-04 20:46:55,580 - feestimator - INFO - total variance: 2.6309
+2026-01-04 20:46:55,580 - feestimator - INFO - estimating firm and worker effects
+2026-01-04 20:46:55,638 - feestimator - INFO - solver time: 0.0552 seconds
+2026-01-04 20:46:55,638 - feestimator - INFO - expected total time: 0.2390 minutes
+2026-01-04 20:46:55,642 - feestimator - INFO - fixed effect R-square 0.9430
+2026-01-04 20:46:55,642 - feestimator - INFO - [fe] variance of residuals 0.1500
+2026-01-04 20:46:55,642 - feestimator - INFO - starting plug-in estimation
+2026-01-04 20:46:55,642 - feestimator - INFO - [fe]
+2026-01-04 20:46:55,645 - feestimator - INFO - var(psi)_fe=0.9683
+2026-01-04 20:46:55,650 - feestimator - INFO - cov(psi, alpha)_fe=0.2694
+2026-01-04 20:46:55,650 - feestimator - INFO - [ho] variance of residuals 0.3716
+2026-01-04 20:46:55,650 - feestimator - INFO - [ho] [approximate trace] ndraws=5
+2026-01-04 20:46:55,715 - feestimator - DEBUG - [ho] [approximate trace] step 1/5 done
+2026-01-04 20:46:55,794 - feestimator - DEBUG - [ho] [approximate trace] step 2/5 done
+2026-01-04 20:46:55,861 - feestimator - DEBUG - [ho] [approximate trace] step 3/5 done
+2026-01-04 20:46:55,941 - feestimator - DEBUG - [ho] [approximate trace] step 4/5 done
+2026-01-04 20:46:56,012 - feestimator - DEBUG - [ho] [approximate trace] step 5/5 done
+2026-01-04 20:46:56,012 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=1000, using 4 core(s)
+2026-01-06 09:32:26,836 - feestimator - INFO - ----- STARTING FE ESTIMATION -----
+2026-01-06 09:32:26,837 - feestimator - INFO - preparing data
+2026-01-06 09:32:26,857 - feestimator - INFO - data firms=99426 workers=343067 observations=742085
+2026-01-06 09:32:26,894 - feestimator - INFO - data movers=343067 stayers=0
+2026-01-06 09:32:26,960 - feestimator - INFO - preparing linear solver
+2026-01-06 09:32:27,055 - feestimator - INFO - total variance: 2.6309
+2026-01-06 09:32:27,055 - feestimator - INFO - estimating firm and worker effects
+2026-01-06 09:32:27,099 - feestimator - INFO - solver time: 0.0419 seconds
+2026-01-06 09:32:27,099 - feestimator - INFO - expected total time: 0.1814 minutes
+2026-01-06 09:32:27,102 - feestimator - INFO - fixed effect R-square 0.9430
+2026-01-06 09:32:27,102 - feestimator - INFO - [fe] variance of residuals 0.1500
+2026-01-06 09:32:27,102 - feestimator - INFO - starting plug-in estimation
+2026-01-06 09:32:27,102 - feestimator - INFO - [fe]
+2026-01-06 09:32:27,104 - feestimator - INFO - var(psi)_fe=0.9683
+2026-01-06 09:32:27,107 - feestimator - INFO - cov(psi, alpha)_fe=0.2694
+2026-01-06 09:32:27,107 - feestimator - INFO - [ho] variance of residuals 0.3716
+2026-01-06 09:32:27,107 - feestimator - INFO - [ho] [approximate trace] ndraws=5
+2026-01-06 09:32:27,158 - feestimator - DEBUG - [ho] [approximate trace] step 1/5 done
+2026-01-06 09:32:27,206 - feestimator - DEBUG - [ho] [approximate trace] step 2/5 done
+2026-01-06 09:32:27,258 - feestimator - DEBUG - [ho] [approximate trace] step 3/5 done
+2026-01-06 09:32:27,309 - feestimator - DEBUG - [ho] [approximate trace] step 4/5 done
+2026-01-06 09:32:27,356 - feestimator - DEBUG - [ho] [approximate trace] step 5/5 done
+2026-01-06 09:32:27,356 - feestimator - INFO - [he] [approximate pii] ndraw_lev_he=1000, using 4 core(s)
+2026-01-06 09:32:51,223 - feestimator - INFO - [he] leverage range 0.2903 to 0.8685
+2026-01-06 09:32:51,299 - feestimator - INFO - [he] variance of residuals 0.3633
+2026-01-06 09:32:51,299 - feestimator - INFO - [he] [approximate trace] ndraws=5
+2026-01-06 09:32:51,396 - feestimator - DEBUG - [he] [approximate trace] step 1/5 done
+2026-01-06 09:32:51,497 - feestimator - DEBUG - [he] [approximate trace] step 2/5 done
+2026-01-06 09:32:51,592 - feestimator - DEBUG - [he] [approximate trace] step 3/5 done
+2026-01-06 09:32:51,688 - feestimator - DEBUG - [he] [approximate trace] step 4/5 done
+2026-01-06 09:32:51,784 - feestimator - DEBUG - [he] [approximate trace] step 5/5 done
+2026-01-06 09:32:51,784 - feestimator - INFO - [fe] VARIANCES
+2026-01-06 09:32:51,784 - feestimator - INFO - var(psi)_fe=0.9683
+2026-01-06 09:32:51,784 - feestimator - INFO - [fe] COVARIANCES
+2026-01-06 09:32:51,784 - feestimator - INFO - cov(psi, alpha)_fe=0.2694
+2026-01-06 09:32:51,784 - feestimator - INFO - [ho] VARIANCE TRACES
+2026-01-06 09:32:51,784 - feestimator - INFO - tr_var(psi)_ho=0.2864 (sd=4.4708e-04)
+2026-01-06 09:32:51,784 - feestimator - INFO - [ho] COVARIANCE TRACES
+2026-01-06 09:32:51,784 - feestimator - INFO - tr_cov(psi, alpha)_ho=-0.1524 (sd=4.4753e-04)
+2026-01-06 09:32:51,784 - feestimator - INFO - [ho] VARIANCES
+2026-01-06 09:32:51,784 - feestimator - INFO - var(psi)_ho=0.8619
+2026-01-06 09:32:51,784 - feestimator - INFO - [ho] COVARIANCES
+2026-01-06 09:32:51,784 - feestimator - INFO - cov(psi, alpha)_ho=0.3260
+2026-01-06 09:32:51,784 - feestimator - INFO - [he] VARIANCE TRACES
+2026-01-06 09:32:51,784 - feestimator - INFO - tr_var(psi)_he=0.1064 (sd=2.6734e-03)
+2026-01-06 09:32:51,784 - feestimator - INFO - [he] COVARIANCE TRACES
+2026-01-06 09:32:51,784 - feestimator - INFO - tr_cov(psi, alpha)_he=-0.0569 (sd=1.4250e-03)
+2026-01-06 09:32:51,784 - feestimator - INFO - [he] VARIANCES
+2026-01-06 09:32:51,784 - feestimator - INFO - var(psi)_he=0.8619
+2026-01-06 09:32:51,784 - feestimator - INFO - [he] COVARIANCES
+2026-01-06 09:32:51,784 - feestimator - INFO - cov(psi, alpha)_he=0.3263
+2026-01-06 09:32:51,786 - feestimator - INFO - outputfile=None, so results not saved
+2026-01-06 09:32:51,786 - feestimator - INFO - ----- DONE WITH FE ESTIMATION -----
